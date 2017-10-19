@@ -2,7 +2,7 @@ Starting out this page will have commands for CLI and Git, it should progress to
 
 | command   |    whatItDo      |
 |----------|:-------------:|
-| col 1 is |  left-aligned |
+| `cat oceans.txt > continents.txt | > takes the standard output of the command on the left and redirects it to the file on the right. |
 | col 2 is |    centered   |
 | col 3 is | right-aligned |
 <h1> HTML </h1>
