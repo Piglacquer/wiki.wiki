@@ -3,11 +3,11 @@ Starting out this page will have commands for CLI and Git, it should progress to
 <h1> CLI and GIT </h1>
 
 `cat oceans.txt > continents.txt`
-- > takes the standard output of the command on the left, and redirects it to the file on the right.
+ > takes the standard output of the command on the left, and redirects it to the file on the right.
 `cat oceans.txt >> continents.txt`
-- >> takes the standard output of the command on the left and **appends** it to the file on the righ$
+ >> takes the standard output of the command on the left and **appends** it to the file on the righ$
 `cat < lakes.txt`
--< takes the standard input from the file on the right and inputs it into the program on the left.
+< takes the standard input from the file on the right and inputs it into the program on the left.
 
 `stuff > stuff
 <h1> HTML </h1>
