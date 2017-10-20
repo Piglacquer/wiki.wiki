@@ -2,11 +2,11 @@ Starting out this page will have commands for CLI and Git, it should progress to
 
 # CLI and GIT
 
-##cat oceans.txt > continents.txt
+## cat oceans.txt > continents.txt
 `>`takes the standard output of the command on the left, and redirects it to the file on the right.
-##cat oceans.txt >> continents.txt
+## cat oceans.txt >> continents.txt
 `>>` takes the standard output of the command on the left and **appends** it to the file on the righ$
-##cat < lakes.txt
+## cat < lakes.txt
  `<` takes the standard input from the file on the right and inputs it into the program on the left.
 
 <h1> HTML </h1>
