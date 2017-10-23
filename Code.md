@@ -29,9 +29,9 @@ This is a command that displays the value of a single environment variable
 ### export USER="Jane Doe"
 `export` makes the variable to be available to all child sessions initiated from the session you are in. This is a way to make the variable persist across programs.
 
-#HTML
-<p>Hyperlink &lt;a href="URL"> TEXT &lt;/a&gt; </p>
-   <p> as a test <a href=https://github.com/Piglacquer/wiki/wiki> HOME </a><p> 
+# HTML
+## Hyperlink
+`<a href="URL">LINK TITLE</a>`
 
 ## Classes
 
