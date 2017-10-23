@@ -32,3 +32,20 @@ This is a command that displays the value of a single environment variable
 <h1> HTML </h1>
 <p>Hyperlink &lt;a href="URL"> TEXT &lt;/a&gt; </p>
    <p> as a test <a href=https://github.com/Piglacquer/wiki/wiki> HOME </a><p> 
+
+# JAVASCRIPT
+
+## DATA TYPES
+`Boolean` True or false
+`Number` Any number, integer or floating point
+`String` Any text
+`Undefined` A space in memory that has nothing in it...yet
+`Null` A space in memory that has been explicitly set to be empty
+`Symbol`
+
+###primitive data are data pieces that cannot be changed.
+
+##WRITING CODE
+`//` makes a single line comment
+/* */ single or multiple line comment
+
