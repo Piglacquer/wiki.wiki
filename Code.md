@@ -32,8 +32,10 @@ This is a command that displays the value of a single environment variable
 #HTML
 <p>Hyperlink &lt;a href="URL"> TEXT &lt;/a&gt; </p>
    <p> as a test <a href=https://github.com/Piglacquer/wiki/wiki> HOME </a><p> 
-##Classes
-###Multiple classes on the same item: `<div class="top grid">` can be accessed in CSS as `.top.grid{}` or if there were multiple `top` classes you could select all classes with `.top{}`
+
+## Classes
+
+### Multiple classes on the same item: `<div class="top grid">` can be accessed in CSS as `.top.grid{}` or if there were multiple `top` classes you could select all classes with `.top{}`
 # JAVASCRIPT
 
 ## DATA TYPES
