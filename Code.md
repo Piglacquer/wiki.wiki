@@ -35,7 +35,9 @@ This is a command that displays the value of a single environment variable
 
 ## Classes
 
-### Multiple classes on the same item: `<div class="top grid">` can be accessed in CSS as `.top.grid{}` or if there were multiple `top` classes you could select all classes with `.top{}`
+### Multiple classes on the same item: 
+`<div class="top grid">` can be accessed in CSS as `.top.grid{}` or if there were multiple `top` classes you could select all classes with `.top{}`
+
 # JAVASCRIPT
 
 ## DATA TYPES
